@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Somya Arora — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#home">Somya<span class="accent">Arora</span></a>
+      
+      <nav class="nav" id="mainNav" aria-label="Main">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education-skills">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-content">
+          <h1>Hi, I'm <strong>Somya</strong> — coder, creator & cricket enthusiast.</h1>
+        
+          <p class="socials">
+            <a href="https://www.linkedin.com/in/somya-arora-607449301/" target="_blank" rel="noopener">LinkedIn</a>
+            <span> • </span>
+            <a href="https://github.com/arorasomya2008-collab" target="_blank" rel="noopener">GitHub</a>
+          </p>
+        </div>
+        <div class="hero-image">
+          <img src="profile.jpg" alt="Profile photo of Somya">
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about-improved">
+      <div class="wrap">
+        <h2 class="big-heading">About Me</h2>
+        <div class="about-panel">
+          <div class="about-left-accent" aria-hidden="true"></div>
+          <div class="about-content">
+            <p>Hi — I'm <strong>Somya Arora</strong>, a first-year B.Tech CSE student. I love solving problems with code, analysing cricket, playing chess, and building small projects that teach me new skills.</p>
+            <p class="about-extra">Outside academics, I work on short-form commentary ideas and practice public speaking to improve delivery and presence.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & SKILLS -->
+    <section id="education-skills" class="section edu-skill">
+      <div class="wrap">
+        <h2 class="big-heading">Education & Skills</h2>
+        <div class="edu-skill-grid">
+          <div class="edu-card" aria-labelledby="edu-title">
+            <div class="edu-head" id="edu-title">📘 Education</div>
+            <div class="edu-body">
+              <p><strong>B.Tech — Computer Science & Engineering</strong> — Delhi Technological University (2025–2029)</p>
+            </div>
+          </div>
+
+          <div class="skills-card" aria-labelledby="skills-title">
+            <div class="skills-head" id="skills-title">💡 Skills</div>
+            <div class="skills-body" role="list">
+              <span class="skill-chip" role="listitem">C</span>
+              <span class="skill-chip" role="listitem">C++</span>
+              <span class="skill-chip" role="listitem">Python</span>
+              <span class="skill-chip" role="listitem">HTML &amp; CSS</span>
+              
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="wrap">
+        <h2 class="big-heading">Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="card-body">
+              <h3>My Portfolio</h3>
+              <p>A portfolio built using HTML & CSS. </p>
+              <p class="links"><a href="#" target="_blank" rel="noopener">View</a></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section alt">
+      <div class="wrap">
+        <h2 class="big-heading">Contact</h2>
+        <div class="contact-grid">
+          <div class="card">
+            <h4>Email</h4>
+            <p><a href="mailto:arorasomya2008@gmail.com">arorasomya2008@gmail.com</a></p>
+          </div>
+          <div class="card">
+            <h4>Profiles</h4>
+            <p><a href="https://www.linkedin.com/in/somya-arora-607449301/" target="_blank" rel="noopener">LinkedIn</a></p>
+            <p><a href="https://github.com/arorasomya2008-collab" target="_blank" rel="noopener">GitHub</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year"></span> Somya Arora — Portfolio</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.getElementById('navToggle');
+    const nav = document.getElementById('mainNav');
+    toggle.addEventListener('click', ()=> nav.classList.toggle('open'));
+  </script>
+</body>
+</html>
